@@ -55,7 +55,19 @@
     .map iframe { width: 100%; height: 100%; min-height: 340px; border: 0; }
     footer { padding: 26px 0; color: var(--muted); font-size: 0.86rem; }
     @media (max-width: 860px) { .nav-links { display: none; } .hero-grid, .row, .contacts { grid-template-columns: 1fr; } }
+  
+  :is(a,button,summary):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
   </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%231f3a2e%27/%3E%3Ctext x=%2750%25%27 y=%2754%25%27 font-family=%27system-ui,sans-serif%27 font-size=%2736%27 font-weight=%27700%27 fill=%27%23e8c488%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27%3EА%3C/text%3E%3C/svg%3E">
+  <link rel="canonical" href="https://motyasavev-oss.github.io/ateliermeb-rybinsk-demo/">
+  <meta property="og:title" content="Ателье мебели — Кухни и шкафы на заказ в Рыбинске с 1992 года">
+  <meta property="og:description" content="Ателье мебели в Рыбинске (ул. Моторостроителей, 21). Производство кухонь и корпусной мебели с 1992 года. Бесплатный техплан под розетки, 3D-проект, фасады МДФ, AGT, пластик, эмаль.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motyasavev-oss.github.io/ateliermeb-rybinsk-demo/">
+  <meta property="og:image" content="https://motyasavev-oss.github.io/ateliermeb-rybinsk-demo/assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Ателье мебели", "url": "https://motyasavev-oss.github.io/ateliermeb-rybinsk-demo/", "telephone": "+7 (920) 130-59-65 / +7 (920) 144-07-22", "address": {"@type": "PostalAddress", "streetAddress": "ул. Моторостроителей, 21 (4-й подъезд, левая арка)", "addressLocality": "Рыбинск", "addressCountry": "RU"}, "description": "Кухни и корпусная мебель на заказ с 1992 года", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.3", "bestRating": "5"}}</script>
 </head>
 <body>
   <header>
@@ -81,7 +93,7 @@
           </div>
         </div>
         <div class="facts">
-          <div class="facts-photo"><img src="assets/hero.jpg" alt="Классическая кухня на заказ — пример проекта" /></div>
+          <div class="facts-photo"><picture><source srcset="assets/hero.webp" type="image/webp"><img src="assets/hero.jpg" alt="Классическая кухня на заказ — пример проекта"  width="1280" height="720" decoding="async"></picture></div>
           <div class="facts-body">
             <div class="fact"><span>Работаем с</span><strong>1992 года</strong></div>
             <div class="fact"><span>Рейтинг Яндекс Карт</span><strong>4.3</strong></div>
@@ -125,7 +137,7 @@
           </div>
         </div>
         <div class="map">
-          <iframe src="https://yandex.ru/map-widget/v1/?ll=38.812844%2C58.040757&z=15&pt=38.812844,58.040757,pm2rdm" title="Ателье мебели на карте Рыбинска"></iframe>
+          <iframe src="https://yandex.ru/map-widget/v1/?ll=38.812844%2C58.040757&z=15&pt=38.812844,58.040757,pm2rdm" title="Ателье мебели на карте Рыбинска" loading="lazy"></iframe>
         </div>
       </div>
     </section>
